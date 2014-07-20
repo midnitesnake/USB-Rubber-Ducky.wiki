@@ -55,7 +55,7 @@ STRING processes the text following taking special care to auto-shift. STRING ca
    STRING Hello World!
 
 
-===WINDOWS or GUI
+===WINDOWS or GUI or COMMAND
 
 Emulates the Windows-Key, sometimes referred to as the Super-key.
 ^ Command ^ Optional Parameters ^
