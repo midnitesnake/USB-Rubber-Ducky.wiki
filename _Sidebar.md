@@ -2,6 +2,7 @@
 * [Home] (/)
 * [Downloads] (Downloads)
 * [Tutorials] (Tutorials)
+* [Language Maps] (Howto_Create_Language_Maps)
 * *Software Encoder*
   * [DuckEncoder](Duckencoder)
   * [Duckyscript](Duckyscript)
