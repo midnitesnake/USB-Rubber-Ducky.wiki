@@ -8,5 +8,6 @@
 * *Software Payloads*
   * [My First Payload] (wiki/My-first-payload)
   * [Payloads] (wiki/Payloads)
-* [License]
+* [HID Codes] (wiki/HID_Codes)
+* License
   * [Atmel](wiki/Atmel_License)
