@@ -1,7 +1,3 @@
-#summary Atmel License Agreement
-
-= Introduction =
-
 END USER LICENSE AGREEMENT
 (ATMEL DEMONSTRATIONS AND EXAMPLES)
 
