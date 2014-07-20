@@ -1,13 +1,13 @@
 # Ducky Wiki
-* [Home] (wiki/)
-* [Downloads] (wiki/Downloads)
+* [Home] (/)
+* [Downloads] (Downloads)
 * [Tutorials] (Tutorials)
 * *Software Encoder*
-  * [DuckEncoder](wiki/Duckencoder)
-  * [Duckyscript](wiki/Duckyscript)
+  * [DuckEncoder](Duckencoder)
+  * [Duckyscript](Duckyscript)
 * *Software Payloads*
-  * [My First Payload] (wiki/My-first-payload)
-  * [Payloads] (wiki/Payloads)
-* [HID Codes] (wiki/HID_Codes)
+  * [My First Payload] (My-first-payload)
+  * [Payloads] (Payloads)
+* [HID Codes] (HID_Codes)
 * License
-  * [Atmel](wiki/Atmel_License)
+  * [Atmel](Atmel_License)
