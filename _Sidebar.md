@@ -7,5 +7,4 @@
 * *Software Payloads*
   * [Tutorials] (Tutorials)
   * [My First Payload] (wiki/My-first-payload)
-  * [Ducky Download] (wiki/Payload---ducky-downloader)
-  * [EICAR AV Test](wiki/Payload---EICAR-AV-test)
+  * [Payloads] (wiki/Payloads)
