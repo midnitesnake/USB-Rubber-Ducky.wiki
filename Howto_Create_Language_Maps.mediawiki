@@ -37,7 +37,7 @@ Simply create a properties file for your language e.g. uk.properites and fill in
  ASCII_72 = KEY_R
 
 ==Creating New Language Support (2)==
-*Optional Method*
+Optional Method:
 
 You can either match up your characters, to those that appear on a QWERTY keyboard.
 
@@ -51,7 +51,6 @@ Easy use an online charset map:
 http://www.charset.org/charactersets.php 
 
 ==Creating New Language Support (3)==
-*Optional Method*
 
 ===Example(Taken from uk.properties)===
  KEY_BACKSLASH = 100
