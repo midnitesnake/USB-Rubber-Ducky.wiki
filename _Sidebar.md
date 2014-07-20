@@ -9,7 +9,7 @@
   * [My First Payload] (My-first-payload)
   * [Payloads] (Payloads)
 * [HID Codes] (HID_Codes)
-* Known VID/PIDs
+* *Known VID/PIDs*
   *[Keyboard] (/Keyboard_VID_PID_List)
   *[Mass Storage] (MSC_VID_PID_List)
   *[Composite] (/Composite_VID_PID_List)
