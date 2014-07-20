@@ -10,8 +10,8 @@
   * [Payloads] (Payloads)
 * [HID Codes] (HID_Codes)
 * *Known VID/PIDs*
-  *[Keyboard] (/Keyboard_VID_PID_List)
-  *[Mass Storage] (MSC_VID_PID_List)
-  *[Composite] (/Composite_VID_PID_List)
+  * [Keyboard] (/Keyboard_VID_PID_List)
+  * [Mass Storage] (MSC_VID_PID_List)
+  * [Composite] (/Composite_VID_PID_List)
 * License
   * [Atmel](Atmel_License)
