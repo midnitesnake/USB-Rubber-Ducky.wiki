@@ -1,5 +1,5 @@
 # Ducky Wiki
-* [Home] (/midnitesnake/USB-Ruber-Ducky/wiki)
+* [Home] (midnitesnake/USB-Rubber-Ducky/wiki)
 * [Downloads] (Downloads)
 * [Tutorials] (Tutorials)
 * [Language Maps] (Howto_Create_Language_Maps)
