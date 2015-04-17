@@ -10,6 +10,8 @@
   * [My First Payload] (My-first-payload)
   * [Payloads] (Payloads)
 * [Advanced](Advanced)
+* Firmware
+  * [Firmware Guide] (Firmware_Guide)
 * [HID Codes] (HID_Codes)
 * *Known VID/PIDs*
   * [Keyboard] (Keyboard_VID_PID_List)
