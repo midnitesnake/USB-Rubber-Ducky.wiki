@@ -9,6 +9,7 @@
 * *Software Payloads*
   * [My First Payload] (My-first-payload)
   * [Payloads] (Payloads)
+* [Advanced](Advanced)
 * [HID Codes] (HID_Codes)
 * *Known VID/PIDs*
   * [Keyboard] (Keyboard_VID_PID_List)
