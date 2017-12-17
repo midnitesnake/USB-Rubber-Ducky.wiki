@@ -1,5 +1,5 @@
 # Ducky Wiki
-* [Home] (/)
+* [Home](/)
 * [Downloads](Downloads)
 * [Tutorials](Tutorials)
 * [Language Maps](Howto_Create_Language_Maps)
